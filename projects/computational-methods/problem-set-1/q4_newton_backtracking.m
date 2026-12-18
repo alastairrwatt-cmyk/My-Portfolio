@@ -1,4 +1,3 @@
-% Computational Methods (McGill University), Problem Set 1: Question 4
 
 function [x, k] = Q4(x0, tol, maxit)
 % find the unique root of f(x)=log(x) using Newton's method with backtracking.

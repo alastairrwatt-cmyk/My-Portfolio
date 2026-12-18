@@ -1,4 +1,3 @@
-% Computational Methods (McGill University), Problem Set 2: Question 2
 
 clc;
 clear;

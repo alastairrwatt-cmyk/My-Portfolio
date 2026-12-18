@@ -1,4 +1,3 @@
-% Computational Methods (McGill University), Problem Set 1: Question 2.1
 
 % Question 2
 
@@ -38,7 +37,7 @@ x_J = x_new; % store solutions and iterations
 it_J = k;
 
 % prints the solution in a nice message
-fprintf('Gauss-Jacobi iteration converged to the solution\n');
+fprintf('Gauss Jacobi iteration converged to the solution\n');
 fprintf('[%.4f  %.4f  %.4f  %.4f]^T\n', x_J(1), x_J(2), x_J(3), x_J(4));
 fprintf('after %d iterations.\n', it_J);
 
@@ -68,7 +67,7 @@ x_GS = x_new; % save answer as before
 it_GS = k;
 
 % prints message
-fprintf('Gauss-Seidel iteration converged to the solution\n');
+fprintf('Gauss Seidel iteration converged to the solution\n');
 fprintf('[%.4f  %.4f  %.4f  %.4f]^T\n', x_GS(1), x_GS(2), x_GS(3), x_GS(4));
 fprintf('after %d iterations.\n', it_GS);
 

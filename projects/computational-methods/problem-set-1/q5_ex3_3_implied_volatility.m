@@ -1,4 +1,3 @@
-% Computational Methods (McGill University), Problem Set 1: Question 5, Exercise 3.3
 
 % sourced from question
 
@@ -73,7 +72,7 @@ end
 
 
 function V = BSVa1(S, K, tau, r, delta, sigma)
-%BSVa1  Black-Scholes call option value using CompEcon cdfn for N(0,1) CDF
+%BSVa1  Black Scholes call option value using CompEcon cdfn for N(0,1) CDF
 %as instructed
 
 % Inputs

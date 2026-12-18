@@ -1,4 +1,3 @@
-% Computational Methods (McGill University), Problem Set 2: Question 1
 
     function solve_alpha_gauss_legendre
 

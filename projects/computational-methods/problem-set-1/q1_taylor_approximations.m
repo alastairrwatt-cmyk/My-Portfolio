@@ -1,4 +1,3 @@
-% Computational Methods (McGill University), Problem Set 1: Question 1
 
     % define the function f(x) and its Taylor approximations
 f = @(x) 1 - exp(-2*x);    % original function f(x)

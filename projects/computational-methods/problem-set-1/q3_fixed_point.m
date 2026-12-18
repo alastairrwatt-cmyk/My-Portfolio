@@ -1,4 +1,3 @@
-% Computational Methods (McGill University), Problem Set 1: Question 3
 
 b_Values = [-2, 0, 1, 2];    % array of b values to test
 x_0 = 0.5;                   % initial guess

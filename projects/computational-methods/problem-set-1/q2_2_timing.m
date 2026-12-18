@@ -1,4 +1,3 @@
-% Computational Methods (McGill University), Problem Set 1: Question 2.2
 
 % Exercise 2.2 timing comparison
 

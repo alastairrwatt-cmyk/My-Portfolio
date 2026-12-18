@@ -1,4 +1,3 @@
-% Computational Methods (McGill University), Problem Set 1: Question 5, Exercise 3.7
 
 function Q5_Ex37()
 % Exercise 3.7

@@ -1,4 +1,3 @@
-% Computational Methods (McGill University), Problem Set 1: Question 5, Exercise 3.5
 
 function Q5_Ex35()
 % Exercise 3.5
